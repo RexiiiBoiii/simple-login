@@ -16,7 +16,7 @@ function Login() {
 
     return (
         <div style={{ textAlign: "center", marginTop: "100px" }}>
-            <h2>Login Page</h2>
+            <h2>Login Page SL</h2>
 
             <div>
                 <input
